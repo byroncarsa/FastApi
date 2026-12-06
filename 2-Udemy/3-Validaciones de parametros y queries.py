@@ -129,8 +129,6 @@ def home():
     return {'message': 'Bienvenidos a Mini Blog por Devtalles'}
 
 
-c
-
 
 @app.get("/posts/by-tags", response_model=List[PostPublic])
 def filter_by_tags(
